@@ -12,6 +12,7 @@
     "equipment_numbers": "product:equipment_numbers",
     "vendor": "product:vendor",
     "manufacturer": "product:manufacturer",
+    "model_name": "product:model_name",
     "c_created": {
       "@id": "product:c_created",
       "@type": "xsd:dateTime"
@@ -91,5 +92,5 @@
   "@type": "rdfs:Class",
   "rdfs:label": "product",
   "rdfs:comment": "Product Schema",
-  "schemaVersion": "0.10.0"
+  "schemaVersion": "0.11.0"
 }

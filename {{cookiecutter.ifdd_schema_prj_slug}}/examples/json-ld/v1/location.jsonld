@@ -44,6 +44,16 @@
       "@type": "@id",
       "@container": "@set"
     },
+    "inZone": {
+      "@id": "location:inZone",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "zoneHas": {
+      "@id": "location:zoneHas",
+      "@type": "@id",
+      "@container": "@set"
+    },
     "containsProduct": {
       "@id": "location:containsProduct",
       "@type": "@id",
@@ -64,5 +74,5 @@
   "@type": "rdfs:Class",
   "rdfs:label": "location",
   "rdfs:comment": "Location Schema",
-  "schemaVersion": "0.10.0"
+  "schemaVersion": "0.11.0"
 }
