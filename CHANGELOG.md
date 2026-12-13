@@ -1,6 +1,15 @@
 # Changelog
 
-The version scheme follows the other IFDD templates: `YY.MM.N`.
+The version scheme follows the other IFDD templates: `YY.MM.XY`, X is the
+variant (0 development/demo, 1 first production variant, …), Y the attempt;
+releases before 26.11.11 followed `YY.MM.N`.
+
+## [26.12.12] - 2026-12-13
+
+- Version aligned across all ifdd-de repositories (26.12.12).
+- Examples: `product` with the term `model_name` (schema version 0.11.0),
+  `location` with `inZone` and `zoneHas` (0.11.0), `function` 0.10.1.
+- Version scheme in the texts: `YY.MM.XY` (before `YY.MM.N`).
 
 ## [26.12.11] - 2026-12-11
 

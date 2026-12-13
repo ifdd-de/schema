@@ -84,5 +84,5 @@
   "@type": "rdfs:Class",
   "rdfs:label": "function",
   "rdfs:comment": "Function Schema",
-  "schemaVersion": "0.10.0"
+  "schemaVersion": "0.10.1"
 }
