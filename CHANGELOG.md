@@ -4,6 +4,12 @@ The version scheme follows the other IFDD templates: `YY.MM.XY`, X is the
 variant (0 development/demo, 1 first production variant, …), Y the attempt;
 releases before 26.11.11 followed `YY.MM.N`.
 
+## [26.12.14] - 2026-12-31
+
+- Version aligned across all ifdd-de repositories (26.12.14).
+- CI: apt no longer reads the Microsoft packages of the runner image, which
+  sometimes answer 403; downloads are tried again.
+
 ## [26.12.13] - 2026-12-31
 
 - Version aligned across all ifdd-de repositories (26.12.13).
